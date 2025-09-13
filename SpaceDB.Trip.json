@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b7c"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b7d"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    tripID: 1"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b7e"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    jetCode: \"JET-001\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b7f"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    launchDate: \"2030-01-01\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b80"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    returnDate: \"2030-12-31\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b81"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    colonists: [1] "
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b82"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b83"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b84"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    tripID: 2"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b85"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    jetCode: \"JET-002\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b86"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    launchDate: \"2031-02-15\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b87"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    returnDate: null"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b88"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "    colonists: [2]"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b89"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c41687a0241b9b47b8a"
+  },
+  "db": {
+    "trips": {
+      "insertMany(": "])"
+    }
+  }
+}]

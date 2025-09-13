@@ -1,0 +1,150 @@
+[{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b6c"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b6d"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    lotNo: 101"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b6e"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    houseType: \"Single\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b6f"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    noOfRooms: 3"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b70"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    squareFeet: 1200"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b71"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    allocatedColonists: [1] "
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b72"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b73"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b74"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    lotNo: 102"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b75"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    houseType: \"Shared\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b76"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    noOfRooms: 5"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b77"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    squareFeet: 2000"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b78"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "    allocatedColonists: [2"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b79"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c01687a0241b9b47b7a"
+  },
+  "db": {
+    "houses": {
+      "insertMany(": "])"
+    }
+  }
+}]

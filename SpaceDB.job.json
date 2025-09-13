@@ -1,0 +1,190 @@
+[{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b57"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b58"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobID: 201"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b59"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobTitle: \"Engineer\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5a"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobDescription: \"Responsible for maintaining E-Jet systems and colony infrastructure.\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5b"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    colonists: [1] "
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5c"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5d"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5e"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobID: 202"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b5f"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobTitle: \"Doctor\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b60"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobDescription: \"Provides medical care and oversees health of colonists.\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b61"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    colonists: [2]"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b62"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b63"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b64"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobID: 203"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b65"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobTitle: \"Farmer\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b66"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    jobDescription: \"Handles hydroponics and food supply management.\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b67"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "    colonists: []"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b68"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c519cf687a0241b9b47b69"
+  },
+  "db": {
+    "jobs": {
+      "insertMany(": "])"
+    }
+  }
+}]

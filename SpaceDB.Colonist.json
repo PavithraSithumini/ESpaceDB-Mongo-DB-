@@ -1,0 +1,280 @@
+[{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b8c"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b8d"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    colonistID: 1"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b8e"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    firstName: \"John\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b8f"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    middleName: \"A\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b90"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    surname: \"Smith\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b91"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    dob: \"1985-04-15\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b92"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    gender: \"Male\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b93"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    contactNo: \"0771234567\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b94"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    civilStatus: \"Married\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b95"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    qualification: \"Engineer\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b96"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    earthAddress: \"123 Earth Street"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b97"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    dependents: [2"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b98"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    tripID: 1"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b99"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9a"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "  {"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9b"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    colonistID: 2"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9c"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    firstName: \"Emily\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9d"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    surname: \"Brown\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9e"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    dob: \"1990-08-22\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47b9f"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    gender: \"Female\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba0"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    contactNo: \"0779876543\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba1"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    civilStatus: \"Single\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba2"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    qualification: \"Doctor\""
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba3"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    earthAddress: \"456 Mars Road"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba4"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    dependents: []"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba5"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "    tripID: 2"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba6"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "  }"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68c51c81687a0241b9b47ba7"
+  },
+  "db": {
+    "colonists": {
+      "insertMany(": "])"
+    }
+  }
+}]
